@@ -1,0 +1,123 @@
+{
+  "heading": "Past Simple and Continuous Tense",
+  "topics": [
+    {
+      "heading": "Past Simple and Continuous Tense",
+      "questions":[
+  {
+    "questionNo": 1,
+    "question": "Which of the following sentences is in the <b>past continuous tense?</b>",
+    "options": [
+      "The playwright completed the script before the deadline.",
+      "The students were discussing the topic when the bell rang.",
+      "The mayor opened the new library last Friday.",
+      "The ship sailed across the harbour in the early morning."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Choose the option that transforms the following sentence in the simple past tense into a <u>negative question:</u><br><b>The company launched a new product last month.</b>",
+    "options": [
+      "Wasn’t the company launching a new product last month?",
+      "Hasn’t the company launched a new product last month?",
+      "Doesn’t the company launch a new product?",
+      "Did the company not launch a new product last month?"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 3,
+    "question": "Why is the following sentence in the past continuous tense?<br>The orchestra was tuning their instruments while the audience was finding their seats.",
+    "options": [
+      "It describes two completed events in the past.",
+      "It shows two ongoing actions happening at the same time in the past.",
+      "It shows one action in progress interrupted by another.",
+      "It lists actions in chronological order."
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": "Choose the right option to fill in the blank (simple past tense):<br><b>The explorers ______ the mountain despite harsh weather conditions.</b>",
+    "options": [
+      "were climbing",
+      "have climbed",
+      "climbed",
+      "climbs"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 5,
+    "question": "Which sentence correctly <b>combines past continuous and simple past?</b>",
+    "options": [
+      "She was reading when the phone rang.",
+      "She read when the phone was ringing.",
+      "She was read when the phone rang.",
+      "She reads when the phone was ringing."
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "Which of the following sentences is in the simple past tense?",
+    "options": [
+      "The children were singing by the fire.",
+      "The captain was steering the ship through the fog.",
+      "The scientists discovered a new species of bird last year.",
+      "The chef was preparing a special dessert."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": "Choose the option that transforms the following sentence into a question (simple past tense):<br><b>The author published her second novel in 2015.</b>",
+    "options": [
+      "Did the author publish her second novel in 2015?",
+      "Was the author publishing her second novel in 2015?",
+      "Does the author publish her second novel in 2015?",
+      "Has the author published her second novel in 2015?"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 8,
+    "question": "Why is the following sentence in the past continuous tense?<br><b>The students were taking notes while the lecturer was explaining the theory.</b>",
+    "options": [
+      "It shows two actions that happened one after another.",
+      "It describes a single completed event.",
+      "It shows two actions that were happening at the same time in the past.",
+      "It describes an action interrupted by another past action."
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 9,
+    "question": "Choose the right option to fill in the blank (past continuous tense):<br><b>The team ______ for the competition when the announcement was made.</b>",
+    "options": [
+      "trained",
+      "trains",
+      "have trained",
+      "was training"
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 10,
+    "question": "Which sentence correctly <b>combines simple past and past continuous tenses simultaneously?</b>",
+    "options": [
+      "He was painting the wall when the ladder fell.",
+      "He painted the wall when the ladder was falling.",
+      "He was painted the wall when the ladder fell.",
+      "He paints the wall when the ladder was falling."
+    ],
+    "answer": 0
+  }
+]
+
+
+
+    }
+  ]
+}
